@@ -46,11 +46,16 @@ AUTHORISATIONS.md          @branchLeft/branchleft-admin
 /README.md                 @branchLeft/branchleft-admin
 LICENSE                    @branchLeft/branchleft-admin
 
-# The shared set below is the standards escape hatches, copied byte for byte,
-# and must stay the final lines: nothing after or between them. The workflows,
-# dependabot.yml and this file are under /.github/.
+# The workflows, dependabot.yml and this file stay owned by the owner here.
+/.github/                @branchLeft/branchleft-admin
+
+# The shared set below is the standards escape hatches, copied byte for byte
+# from standards templates/codeowners, and must stay the final lines: nothing
+# after or between them.
 /.standardsignore        @branchLeft/branchleft-admin
 /.standards.mode         @branchLeft/branchleft-admin
 /.docs-lint*             @branchLeft/branchleft-admin
 /.standards-db-tooling   @branchLeft/branchleft-admin
-/.github/                @branchLeft/branchleft-admin
+/.github/CODEOWNERS      @branchLeft/branchleft-admin
+/.github/workflows/standards.yml  @branchLeft/branchleft-admin
+/.github/workflows/docs-lint.yml  @branchLeft/branchleft-admin
