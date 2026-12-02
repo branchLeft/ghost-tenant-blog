@@ -44,8 +44,16 @@ class LiveFile(unittest.TestCase):
     def test_the_shared_lines_are_last(self) -> None:
         patterns = [rule.pattern for rule in co.parse(LIVE)]
         self.assertEqual(
-            ["/.standardsignore", "/.standards.mode", "/.docs-lint*", "/.standards-db-tooling", "/.github/"],
-            patterns[-5:],
+            [
+                "/.standardsignore",
+                "/.standards.mode",
+                "/.docs-lint*",
+                "/.standards-db-tooling",
+                "/.github/CODEOWNERS",
+                "/.github/workflows/standards.yml",
+                "/.github/workflows/docs-lint.yml",
+            ],
+            patterns[-7:],
         )
 
 

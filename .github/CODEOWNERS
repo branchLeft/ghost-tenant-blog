@@ -37,6 +37,7 @@ AUTHORISATIONS.md          @branchLeft/branchleft-admin
 /scripts/codeowners_owned.py              @branchLeft/branchleft-admin
 /scripts/test_codeowners_owned.py         @branchLeft/branchleft-admin
 /scripts/testdata/codeowners/             @branchLeft/branchleft-admin
+/scripts/testdata/assert-environment-gated/  @branchLeft/branchleft-admin
 /test/render.test.ts                      @branchLeft/branchleft-admin
 
 # What runs on a contributor's machine before a commit.

@@ -48,6 +48,7 @@ SAMPLES: tuple[tuple[str, bool, str], ...] = (
     ("scripts/codeowners_owned.py", True, "proof tool of this file"),
     ("scripts/test_codeowners_owned.py", True, "gate test"),
     ("scripts/testdata/codeowners/before.txt", True, "gate fixture"),
+    ("scripts/testdata/assert-environment-gated/stub-gh.sh", True, "gate fixture"),
     ("test/render.test.ts", True, "test that the stack records no secret"),
     (".pre-commit-config.yaml", True, "runs on contributor machines"),
     # Workflows and the standards escape hatches.

@@ -51,22 +51,11 @@ ERROR_BODY = {"message": "Not Found", "status": "404"}
 UNREADABLE = "UNREADABLE"  # the stub `gh` exits 1: an API error, a 403, no network
 GARBAGE = "GARBAGE"  # the stub `gh` exits 0 and prints something that is not JSON
 
-STUB_GH = """#!/bin/bash
-# Stands in for `gh`. Logs every call; any call that is not one of the two
-# reads the step is meant to make exits 99.
-echo "$*" >> "$STUB_LOG"
-[ "$1" = "api" ] || exit 99
-case "$2" in
-  repos/*/environments/production/deployment_protection_rules) src="$STUB_RULES" ;;
-  repos/*/environments/production) src="$STUB_ENV" ;;
-  *) exit 99 ;;
-esac
-case "$(cat "$src")" in
-  UNREADABLE) echo "gh: HTTP 500" >&2; exit 1 ;;
-  GARBAGE) echo "<html>not json</html>"; exit 0 ;;
-  *) cat "$src" ;;
-esac
-"""
+# The body of the stub `gh` lives in a file, not a string literal: the CMT-4
+# classifier reads a triple-quoted block's closing delimiter as an opener.
+STUB_GH = (SCRIPTS / "testdata" / "assert-environment-gated" / "stub-gh.sh").read_text(
+    encoding="utf-8"
+)
 
 
 def _deploy_job_lines() -> list[str]:

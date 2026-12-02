@@ -18,6 +18,17 @@ updates:
       - 'dependencies'
 
   # Actions used by workflows in .github/workflows.
+  # The theme: its Python project (theme/pyproject.toml).
+  - package-ecosystem: 'pip'
+    directory: '/theme'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+    open-pull-requests-limit: 5
+    labels:
+      - 'dependencies'
+
+  # Actions used by workflows in .github/workflows.
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
