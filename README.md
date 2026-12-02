@@ -1,5 +1,7 @@
 # blog — Ghost platform tenant stack
 
+> A per-tenant repository is not how a tenant is created, configured or upgraded. A tenant is a record in the portal database, applied by the provisioning controller (see `ghost-platform/CONTRIBUTING.md`, "What belongs here, and what doesn't"). This repo holds only the existing tenant's stack until it retires.
+
 The infrastructure repo for one tenant of the branchLeft Ghost hosting
 platform: stack `blog`, generated from
 [`ghost-platform-tenant-template`](https://github.com/branchLeft/ghost-platform-tenant-template).

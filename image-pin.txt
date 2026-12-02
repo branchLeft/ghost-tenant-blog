@@ -1,1 +1,1 @@
-ghcr.io/branchleft/ghost-tenant@sha256:6209d10360e108d143e2318350fda42ee44453f96108b1e8eaf572c47129db9e
+ghcr.io/branchleft/ghost-tenant@sha256:f053d548abf563ad62b164ecc0923a731c16c02ca825bfa185fe8f9522853f5e
